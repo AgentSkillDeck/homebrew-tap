@@ -1,5 +1,7 @@
 # AgentSkillDeck Homebrew tap
 
+[![Support me on Ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/laxsociety)
+
 ```sh
 brew install agentskilldeck/tap/keepwatch-cli
 ```

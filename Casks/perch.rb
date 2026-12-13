@@ -1,9 +1,9 @@
 cask "perch" do
   arch arm: "arm64", intel: "x64"
 
-  version "0.1.17"
-  sha256 arm:   "bc522026d14076fc6e617904427df79cdc48af5c2d9436567f50e7fb9472291f",
-         intel: "26586ae86460efb7f7a2294238fccf9bb73b2b8a538bde7e58c65efc6e824ad5"
+  version "0.1.18"
+  sha256 arm:   "d30fc339eec1bfa4f8bab7aa7bde8d42ad311c557da2e5a15045fbe554e52fd9",
+         intel: "318915636ac74a4c5a1119b51aa23d158bdd4d709494ef462e647e2f60f4dea8"
 
   url "https://github.com/AgentSkillDeck/perch/releases/download/v#{version}/Perch-#{version}-mac-#{arch}.dmg"
   name "Perch"
